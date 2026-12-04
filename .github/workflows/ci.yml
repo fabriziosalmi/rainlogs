@@ -118,6 +118,7 @@ jobs:
 
       - name: Run migrations
         env:
+          # l0git: ignore creds_in_url reason: throwaway CI service database, runner only
           DATABASE_URL: postgres://rainlogs:testpass@localhost:5432/rainlogs_test?sslmode=disable
         run: migrate -path=./migrations -database "$DATABASE_URL" up
 
@@ -126,6 +127,7 @@ jobs:
 
       - name: Run integration tests
         env:
+          # l0git: ignore creds_in_url reason: throwaway CI service database, runner only
           RAINLOGS_DATABASE_DSN: postgres://rainlogs:testpass@localhost:5432/rainlogs_test?sslmode=disable
           RAINLOGS_REDIS_ADDR: localhost:6379
           RAINLOGS_JWT_SECRET: test-jwt-secret-for-ci-at-least-32-chars
