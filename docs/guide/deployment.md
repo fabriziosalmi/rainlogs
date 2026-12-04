@@ -171,6 +171,7 @@ sudo -u postgres psql -c "CREATE USER rainlogs WITH ENCRYPTED PASSWORD 'secure_p
 sudo -u postgres psql -c "GRANT ALL PRIVILEGES ON DATABASE rainlogs TO rainlogs;"
 
 # Run Migrations
+# l0git: ignore creds_in_url reason: example password in the deployment guide, replace it
 export RAINLOGS_DATABASE_URL="postgres://rainlogs:secure_password@localhost:5432/rainlogs?sslmode=disable"
 make migrate-up
 ```
