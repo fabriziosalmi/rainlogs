@@ -37,5 +37,6 @@ stringData:
   REDIS_PASSWORD: "changeme"
   RAINLOGS_S3_ACCESS_KEY_ID: "changeme"
   RAINLOGS_S3_SECRET_ACCESS_KEY: "changeme"
+  # slopless-disable-next-line VBC-001 -- example value of the default Secret; README says to generate one with openssl rand -hex 32
   RAINLOGS_JWT_SECRET: "0123456789abcdef0123456789abcdef" # Ensure 32 bytes
   RAINLOGS_KMS_KEY: "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef" # 32 bytes hex
